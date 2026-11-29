@@ -1,37 +1,28 @@
 ---
 # title: "Kata Pengantar"
-author: "Bakti Siregar, M.Sc."
+author: "Midori Suyen Tifanny Oyamori"
 description: "Deskripsi Singkat"
 ---
 
 # Kata Pengantar {.unnumbered}
 
-Dengan mengucap syukur kepada Tuhan Yang Maha Esa, saya sangat senang dapat mempersembahkan eBook **"Quarto Template"** kepada para pembaca dan pengguna. eBook ini disusun sebagai panduan praktis untuk membantu mahasiswa, dosen, peneliti, serta praktisi dalam memanfaatkan Quarto sebagai salah satu perangkat untuk menyusun, mengelola, dan menerbitkan dokumen secara profesional.
+Buku ini disusun untuk menjembatani pemahaman pembaca dari statistika deskriptif menuju statistika inferensial secara runtut, intuitif, dan aplikatif. Melalui dua pokok bahasan utama—**Distribusi Sampling dan Estimasi** serta **Konsep dan Uji Hipotesis**—pembaca diajak memahami bagaimana kesimpulan tentang suatu populasi dapat ditarik secara terukur dari data sampel.
 
-Quarto merupakan perangkat *open-source scientific and technical publishing* yang memungkinkan pengguna mengintegrasikan teks, kode pemrograman, hasil analisis, visualisasi data, serta berbagai elemen pendukung lainnya ke dalam satu dokumen. Dengan Quarto, proses penulisan dan publikasi dapat dilakukan secara lebih terstruktur, reproducible, dan efisien dalam berbagai format keluaran, seperti HTML, PDF, Microsoft Word, serta format publikasi lainnya.
+Pada bagian pertama, pembahasan berfokus pada perbedaan distribusi populasi, sampel, dan sampling, sifat rata-rata dan proporsi sampel, *Central Limit Theorem* (CLT), *standard error*, selang kepercayaan, serta perencanaan ukuran sampel. Bagian kedua melanjutkan fondasi tersebut ke logika uji hipotesis, perumusan $H_0$ dan $H_1$, tingkat signifikansi, *p-value*, kesalahan Tipe I dan Tipe II, *power* uji, hingga ketepatan menafsirkan hasil analisis.
 
-Contoh sitasi: tuliskan `[@xie2015]` untuk merujuk entri `xie2015` di `references/book.bib`. Pada hasil render, sitasinya tampil seperti ini [@xie2015].
-
-Melalui eBook ini, pembaca akan diperkenalkan pada penggunaan template Quarto, mulai dari pengenalan struktur proyek, pengaturan konfigurasi, penulisan dokumen menggunakan Markdown, integrasi kode pemrograman, pengelolaan referensi, hingga proses *rendering* menjadi dokumen yang siap digunakan dan dipublikasikan.
-
-Materi disusun secara bertahap agar mudah dipahami dan dipraktikkan, termasuk oleh pengguna yang baru pertama kali mengenal Quarto. Template dan contoh yang disajikan diharapkan dapat menjadi referensi dalam mengembangkan berbagai kebutuhan dokumentasi akademik, laporan penelitian, modul pembelajaran, buku elektronik, maupun publikasi berbasis data.
-
-Saya berharap eBook ini dapat memberikan manfaat nyata dalam mendukung peningkatan literasi digital, produktivitas akademik, dan penerapan praktik penulisan ilmiah yang modern. Lebih dari sekadar panduan teknis, eBook ini diharapkan dapat mendorong pembaca untuk mengeksplorasi berbagai kemampuan Quarto dan mengembangkan template sesuai dengan kebutuhan masing-masing.
-
-Saya menyadari bahwa eBook ini masih memiliki ruang untuk penyempurnaan. Oleh karena itu, kritik, saran, dan masukan dari para pembaca sangat diharapkan sebagai bahan evaluasi untuk pengembangan edisi berikutnya.
+Seluruh konsep diperkuat dengan simulasi, visualisasi, studi kasus kontekstual, dan latihan mandiri berbasis pemrograman **R** agar pembaca tidak hanya terampil melakukan perhitungan, tetapi juga cermat mengambil keputusan berbasis data secara bertanggung jawab.
 
 Akhir kata, semoga eBook ini dapat menjadi referensi yang bermanfaat dan memberikan kontribusi positif bagi dunia pendidikan, penelitian, dan pengembangan ilmu pengetahuan.
 
-**Bakti Siregar, M.Sc.**  
+**Midori Suyen Tifanny Oyamori**  
 Penulis
 
 
 ## Penulis 
 
-![Foto Bakti Siregar, M.Sc.](images/author/Bakti.png){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
+![Foto Midori Suyen Tifanny Oyamori](images/author/Midori Suyen.jpeg){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
 
-**[Bakti Siregar, M.Sc., CDS](https://www.linkedin.com/in/dsciencelabs/)** bekerja sebagai Dosen di Prodi Sains Data Institut Teknologi Sains Bandung. Beliau adalah meraih gelar Magister-nya dari Departemen Matematika Terapan (Applied Mathematics) National Sun Yat Sen University, Taiwan. Selain mengajar beliau juga pernah bekerja sebagai **Data Scientist Freelance** di perusahaan-perusahaan ternama seperti [JNE](https://www.jne.co.id/id/beranda), [Samora Group](https://www.samoragroup.co.id/home/en), [Pertamina](https://www.pertamina.com/), dan saat ini masih aktif sebagai **Data Scientist Freelance** di [PT. Green City Traffic](PT. Green City Traffic). Beliau memiliki antusiasme khusus dalam mengerjakan proyek (mengajar) Big Data Analytics, Machine Learning, Optimisasi, dan Analisis Time Series di bidang keuangan dan investasi. Keahlian utama yang dimilikinya adalah bahasa pemrograman Statistik seperti R Studio dan Python. Beliau juga sudah terbiasa dalam mengaplikasikan sistem basis data MySQL/NoSQL untuk manajemen data, serta mahir dalam menggunakan tools Big Data seperti Spark dan Hadoop. Beberapa project beliau dapat dilihat di link berikut: [Rpubs](https://rpubs.com/dsciencelabs), [Github](https://github.com/dsciencelabs), [Website](https://dsciencelabs.github.io/web/index.html), dan [Kaggle](https://www.kaggle.com/baktisiregar/code). 
-
+**[Midori Suyen Tifanny Oyamori](https://www.linkedin.com/in/midori-oyamori-6b3673372?utm_source=share_via&utm_content=profile&utm_medium=member_android)** adalah mahasiswa baru Program Studi Sains Data di Institut Teknologi Sains Bandung (ITSB). Saat ini sedang membangun fondasi di bidang statistika, eksplorasi dan pengolahan data, serta pemrograman dasar untuk mendukung pengambilan keputusan berbasis data. Memiliki ketertarikan pada visualisasi data, analisis data, dan penerapan machine learning maupun analitik pada studi kasus nyata. Dalam keseharian akademik, mulai berlatih menggunakan bahasa pemrograman seperti R dan Python di RStudio maupun Visual Studio Code., mengolah data terstruktur, serta menyusun laporan dan visualisasi interaktif. Beberapa catatan praktikum, latihan kode, dan proyek awal dapat dilihat di GitHub(https://github.com/MidoriSuyen) dan RPubs.
 
 ## Ucapan Terima Kasih 
 
@@ -48,4 +39,4 @@ Saya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan mem
 
 Semua masukan dan tanggapan Anda sangat berarti bagi kami untuk memperbaiki Ebook Quarto Template ini kedepannya. Bagi para pembaca/pengguna yang ingin menyampaikan masukan dan tanggapan, dipersilahkan melalui kontak dibawah ini!
 
-**Email:** dsciencelabs@outlook.com
+**Email:** Midorioyamori@gmail.com
