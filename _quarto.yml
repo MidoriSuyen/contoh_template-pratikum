@@ -13,7 +13,7 @@ book:
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/cover book.jpeg
-  repo-url: https://github.com/MidoriSuyen
+  repo-url: https://github.com/MidoriSuyen/contoh_template-pratikum.git
   repo-actions: [edit, issue]
   sidebar:
     tools:
