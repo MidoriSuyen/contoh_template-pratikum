@@ -199,3 +199,100 @@ body {
 *::-moz-selection {
   background: none;
 }
+
+
+/* ================================================================
+   TEMA BIRU PASTEL: 3 campuran biru
+   ================================================================ */
+:root {
+  --biru-1: #E8F4FD;      /* biru sangat muda */
+  --biru-2: #BFDDF7;      /* biru pastel */
+  --biru-3: #8EC5F0;      /* biru langit lembut */
+  --biru-teks: #14548C;
+  --biru-tua: #0B3A63;
+  --biru-garis: #7DB8E8;
+}
+
+/* ---------- Latar halaman ---------- */
+body {
+  background: linear-gradient(135deg, var(--biru-1) 0%, var(--biru-2) 50%, var(--biru-3) 100%) fixed;
+}
+
+/* ---------- PANEL KIRI (sidebar navigasi) ---------- */
+#quarto-sidebar,
+.sidebar.sidebar-navigation {
+  background: linear-gradient(180deg, var(--biru-3) 0%, var(--biru-2) 45%, var(--biru-1) 100%) !important;
+  border-right: 2px solid var(--biru-garis);
+  box-shadow: 4px 0 14px rgba(20, 84, 140, 0.12);
+}
+#quarto-sidebar .sidebar-item a,
+#quarto-sidebar .sidebar-title a,
+#quarto-sidebar .sidebar-item-text {
+  color: var(--biru-teks);
+}
+#quarto-sidebar .sidebar-item a:hover,
+#quarto-sidebar .sidebar-item a.active {
+  color: var(--biru-tua);
+  font-weight: 600;
+}
+#quarto-sidebar .aa-Form {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: var(--biru-garis);
+}
+
+/* ---------- PANEL TENGAH (isi bab) ---------- */
+#quarto-document-content,
+main.content {
+  background: linear-gradient(180deg, #F7FBFF 0%, var(--biru-1) 100%);
+
+
+  /* ================================================================
+   PERBAIKAN: panel tengah menyatu dengan biru di pinggirannya
+   ================================================================ */
+
+/* Latar halaman: gradasi biru lembut yang halus */
+body {
+  background: linear-gradient(135deg, #EAF5FE 0%, #CFE5F8 50%, #A9D2F3 100%) fixed !important;
+}
+
+/* Panel tengah: transparan, tanpa kotak/bayangan, jadi menyatu dengan latar */
+#quarto-document-content,
+main.content {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 1.5rem 2rem;
+}
+
+/* Sidebar kiri dan kanan: semi-transparan agar sambung dengan latar */
+#quarto-sidebar,
+.sidebar.sidebar-navigation {
+  background: rgba(255, 255, 255, 0.28) !important;
+  border-right: 1px solid rgba(20, 84, 140, 0.15) !important;
+  box-shadow: none !important;
+}
+#quarto-margin-sidebar {
+  background: rgba(255, 255, 255, 0.28) !important;
+  border-left: 1px solid rgba(20, 84, 140, 0.15) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Blok kode: putih tembus pandang supaya serasi dengan latar biru */
+main.content div.sourceCode,
+main.content pre.sourceCode,
+main.content pre {
+  background: rgba(255, 255, 255, 0.55) !important;
+  border-left: 4px solid #8EC5F0 !important;
+  border-radius: 8px;
+}
+
+/* Output R (hasil tabel teks) juga ikut transparan */
+main.content pre:not(.sourceCode) {
+  background: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Garis di bawah judul bagian */
+main.content h2 {
+  border-bottom: 2px solid rgba(20, 84, 140, 0.2) !important;
+}

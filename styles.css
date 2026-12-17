@@ -1,0 +1,74 @@
+﻿/* ===== Palet 3 biru ===== */
+:root {
+  --biru-1: #E8F4FD;   /* biru sangat muda */
+  --biru-2: #BFDDF7;   /* biru pastel */
+  --biru-3: #8EC5F0;   /* biru langit lembut */
+  --biru-teks: #14548C;
+  --biru-garis: #7DB8E8;
+}
+
+/* ===== Latar halaman ===== */
+body {
+  background: linear-gradient(135deg, var(--biru-1) 0%, var(--biru-2) 50%, var(--biru-3) 100%) fixed;
+}
+
+/* ===== Panel KIRI (sidebar navigasi) ===== */
+#quarto-sidebar,
+.sidebar.sidebar-navigation {
+  background: linear-gradient(180deg, var(--biru-3) 0%, var(--biru-2) 45%, var(--biru-1) 100%) !important;
+  border-right: 2px solid var(--biru-garis);
+  box-shadow: 4px 0 14px rgba(20, 84, 140, 0.12);
+}
+#quarto-sidebar .sidebar-item a,
+#quarto-sidebar .sidebar-title a {
+  color: var(--biru-teks);
+}
+#quarto-sidebar .sidebar-item a:hover,
+#quarto-sidebar .sidebar-item a.active {
+  color: #0B3A63;
+  font-weight: 600;
+}
+#quarto-sidebar .sidebar-search .aa-Autocomplete input,
+#quarto-sidebar .aa-Form {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: var(--biru-garis);
+}
+
+/* ===== Panel TENGAH (isi bab) ===== */
+#quarto-document-content,
+main.content {
+  background: linear-gradient(180deg, #F7FBFF 0%, var(--biru-1) 100%);
+  border-radius: 14px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 4px 18px rgba(20, 84, 140, 0.15);
+}
+main.content h1, main.content h2, main.content h3 {
+  color: var(--biru-teks);
+}
+main.content h2 {
+  border-bottom: 2px solid var(--biru-2);
+}
+main.content pre.sourceCode,
+main.content div.sourceCode {
+  background: #EAF4FD;
+  border-left: 4px solid var(--biru-3);
+}
+
+/* ===== Panel KANAN (Daftar Isi) ===== */
+#quarto-margin-sidebar {
+  background: linear-gradient(180deg, var(--biru-1) 0%, var(--biru-2) 55%, var(--biru-3) 100%);
+  border-left: 2px solid var(--biru-garis);
+  border-radius: 14px 0 0 14px;
+  padding: 1rem 0.8rem;
+  box-shadow: -4px 0 14px rgba(20, 84, 140, 0.12);
+}
+#TOC a,
+#quarto-margin-sidebar a {
+  color: var(--biru-teks);
+}
+#TOC a.active,
+#quarto-margin-sidebar a.active {
+  color: #0B3A63;
+  font-weight: 600;
+  border-left-color: #1E6FB5;
+}

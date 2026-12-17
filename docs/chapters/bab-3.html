@@ -72,7 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../references/referensi.html" rel="next">
+<link href="../chapters/bab-4.html" rel="next">
 <link href="../chapters/bab-2.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -209,6 +209,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../chapters/bab-3.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Uji z dan Uji t</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bab-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">bab-4.html</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bab-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Two Way ANOVA</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -677,7 +689,7 @@ attr(,"conf.level")
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>desain_B <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">rnorm</span>(<span class="dv">32</span>, <span class="at">mean =</span> <span class="dv">65</span>, <span class="at">sd =</span> <span class="dv">11</span>), <span class="dv">1</span>)</span>
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>ringkas <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="fu">c</span>(<span class="at">n =</span> <span class="fu">length</span>(x), <span class="at">Mean =</span> <span class="fu">mean</span>(x), <span class="at">SD =</span> <span class="fu">sd</span>(x), <span class="at">Median =</span> <span class="fu">median</span>(x))</span>
-<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">round</span>(<span class="fu">rbind</span>(<span class="at">A_lama =</span> <span class="fu">ringkas</span>(desain_A), <span class="at">B_baru =</span> <span class="fu">ringkas</span>(desain_B)), <span class="dv">2</span>),</span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">round</span>(<span class="fu">rbind</span>(<span class="at">A_lama =</span> <span class="fu">ringkas</span>(desain_A), <span class="at">B_baru =</span> <span class="fu">ringkas</span>(desain_B)), <span class="dv">2</span>),</span>
 <span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>      <span class="at">caption =</span> <span class="st">"Waktu checkout (detik)"</span>)</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -914,7 +926,7 @@ mean difference
 <h3 data-number="3.6.2" class="anchored" data-anchor-id="mengapa-pasangan-penting"><span class="header-section-number">3.6.2</span> Mengapa Pasangan Penting?</h3>
 <p>Apa yang terjadi jika data yang sama keliru dianalisis sebagai dua kelompok independen?</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(<span class="fu">data.frame</span>(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">data.frame</span>(</span>
 <span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">Analisis =</span> <span class="fu">c</span>(<span class="st">"Berpasangan (benar)"</span>, <span class="st">"Independen (keliru)"</span>),</span>
 <span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">t =</span> <span class="fu">round</span>(<span class="fu">c</span>(<span class="fu">t.test</span>(pelatihan<span class="sc">$</span>sesudah, pelatihan<span class="sc">$</span>sebelum, <span class="at">paired =</span> <span class="cn">TRUE</span>)<span class="sc">$</span>statistic,</span>
 <span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a>              <span class="fu">t.test</span>(pelatihan<span class="sc">$</span>sesudah, pelatihan<span class="sc">$</span>sebelum)<span class="sc">$</span>statistic), <span class="dv">3</span>),</span>
@@ -2120,8 +2132,8 @@ document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach((li
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../references/referensi.html" class="pagination-link" aria-label="Referensi">
-        <span class="nav-page-text">Referensi</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/bab-4.html" class="pagination-link" aria-label="bab-4.html">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">bab-4.html</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
